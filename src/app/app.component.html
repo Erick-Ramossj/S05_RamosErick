@@ -1,0 +1,14 @@
+<div class="container">
+  <h1>🗒️ Lista Tareas</h1>
+
+  <app-task-input (tareaAgregada)="agregarTarea($event)"></app-task-input>
+
+  <p>Total tareas: {{ tareas.length }}</p>
+
+  <app-task-list 
+    [tareas]="tareas"
+    (eliminar)="eliminarTarea($event)"
+    (toggle)="toggleTarea($event)">
+  </app-task-list>
+
+</div>
