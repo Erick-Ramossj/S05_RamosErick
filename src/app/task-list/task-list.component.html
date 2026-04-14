@@ -8,8 +8,6 @@
     <span 
       (click)="toggle.emit(i)"
       [style.textDecoration]="tarea.completada ? 'line-through' : 'none'"
-      [style.color]="tarea.completada ? 'gray' : 'black'"
-      style="cursor: pointer;"
     >
       {{ tarea.texto }}
     </span>
